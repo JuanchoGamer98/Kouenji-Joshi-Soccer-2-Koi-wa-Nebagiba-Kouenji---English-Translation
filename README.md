@@ -34,14 +34,11 @@ Also updates 18 non-Japanese punctuation/label entries and adds 51 compact font 
 4. Apply the patch and save the resulting `.nds` file.
 5. Back up your save data before testing. Use the same save filename as the patched ROM if required by your emulator. Prefer in-game saves over save states when changing versions; save compatibility has not been exhaustively tested.
 
-**Existing v0.9.6 users:** use `Kouenji2_EN_v0.9.6_to_v1.0_RC1.bps` only on the exact v0.9.6 patched ROM (CRC32 `28C2FAF4`). Both patch methods produce the same output.
-
 ## ROM checksums
 
 | ROM | CRC32 | SHA-256 |
 | --- | --- | --- |
 | Clean Japanese | `ED66FA19` | `93f6801d3e34b9c93d763839a5006ef90472b0cc5530b0c3141d1efc15ae1a83` |
-| v0.9.6 | `28C2FAF4` | `e8204b8753d0b70e6eb304fa397153c45dcfa2cf8b8c2e5de6a31f521ffaeeb0` |
 | v1.0 RC1 | `C57ED4B8` | `ed043da7fa41fa2aee0e85074f396e8147cdebe10f305b6798b8cfa1e16818ba` |
 
 Patch file SHA-256 values are in `SHA256SUMS.txt`.
