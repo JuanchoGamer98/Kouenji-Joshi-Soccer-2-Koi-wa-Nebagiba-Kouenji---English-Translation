@@ -6,6 +6,19 @@ An unofficial English fan translation of **Kouenji Joshi Soccer 2: Koi wa Nebagi
 
 **Status: release candidate — script translation coverage complete; full gameplay and language QA pending.**
 
+## Screenshots
+
+| English Dialogue | Compact Font |
+|---|---|
+| ![Moeru](screenshots/01-dialogue-moeru.png) | ![Michiru](screenshots/02-dialogue-michiru.png) |
+
+## Graphic Improvements
+
+![Corrected Yuki Portrait](asset-previews/yuki-corrected-portrait.png)
+
+![English Training Graphics](asset-previews/training-transitions.png)
+
+
 ## Features
 
 - English translation of all 21,278 Japanese-containing entries identified in the original game scripts.
