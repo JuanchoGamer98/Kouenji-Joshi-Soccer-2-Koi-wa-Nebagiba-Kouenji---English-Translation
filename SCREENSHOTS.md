@@ -1,19 +1,35 @@
 ## Screenshots
 
-Photos of earlier development builds running on handheld hardware, cropped and perspective-corrected. They are not direct emulator captures or tests of v1.0 RC1.
+| Title Screen | English Story Dialogue |
+| :---: | :---: |
+| ![Title Screen](01-title-screen-hd.png) | ![Story Dialogue](02-story-dialogue-hd.png) |
 
-| Dialogue example | Dialogue example |
-| --- | --- |
-| ![Moeru dialogue](screenshots/01-dialogue-moeru.png) | ![Michiru dialogue](screenshots/02-dialogue-michiru.png) |
+| System Menu | English Dialogue |
+| :---: | :---: |
+| ![System Menu](03-system-menu-hd.png) | ![Karate Scene](04-karate-dialogue-hd.png) |
 
-### Translated asset previews
+*Actual melonDS captures, cropped to remove external borders and upscaled for readability. No AI redraws.*
 
-These are reconstructed game assets, not gameplay screenshots.
+## Graphic Improvements
 
-![Translated training transition graphics](asset-previews/training-transitions.png)
+### Translated Map Locations
 
-![Corrected Yuki portrait](asset-previews/yuki-corrected-portrait.png)
+![English map labels and map assets](translated-map-locations.png)
 
-### Additional historical testing photos
+| English Main Menu | Improved Save/Load Interface |
+| :---: | :---: |
+| ![Main Menu](main-menu-buttons.png) | ![Save and Load](save-load-popups.png) |
 
-The options, town map and load menu images show earlier builds; some Japanese text and graphical issues are visible. Replace these with fresh RC1 captures when available.
+### Improved Dialogue Font
+
+![Font Comparison](font-comparison.png)
+
+### Player Portraits
+
+![Training portraits, including the corrected Yuki portrait](training-player-portraits.png)
+
+### English Training Graphics
+
+![Training](training-transitions.png)
+
+*Graphic previews are reconstructed game assets or comparisons, not emulator screenshots. The portrait sheet includes the modified Yuki artwork.*
