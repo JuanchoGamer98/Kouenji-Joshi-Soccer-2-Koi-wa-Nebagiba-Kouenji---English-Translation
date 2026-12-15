@@ -8,13 +8,13 @@ An unofficial English fan translation of **Kouenji Joshi Soccer 2: Koi wa Nebagi
 
 ## Screenshots
 
-| English Dialogue | Compact Font |
+| Title Screen | English Story Dialogue |
 |:---:|:---:|
-| ![Moeru](01-dialogue-moeru.png) | ![Michiru](02-dialogue-michiru.png) |
+| ![Title Screen](01-title-screen-hd.png) | ![Story Dialogue](02-story-dialogue-hd.png) |
 
-| Options Menu | Town Exploration |
+| System Menu | English Dialogue |
 |:---:|:---:|
-| ![Options](03-options-earlier-build.png) | ![Town Map](04-town-map-earlier-build.png) |
+| ![System Menu](03-system-menu-hd.png) | ![Karate Scene](04-karate-dialogue-hd.png) |
 
 ## Graphic Improvements
 
@@ -26,15 +26,19 @@ An unofficial English fan translation of **Kouenji Joshi Soccer 2: Koi wa Nebagi
 
 ![Font Comparison](font-comparison.png)
 
-### Corrected Yuki Portrait
+### Translated Map Locations
 
-![Yuki](yuki-corrected-portrait.png)
+![Map Locations](translated-map-locations.png)
+
+### Player Portraits
+
+![Player Portraits](training-player-portraits.png)
 
 ### English Training Graphics
 
 ![Training](training-transitions.png)
 
-*Gameplay photographs were taken during testing of earlier builds. Graphic previews were reconstructed from modified game assets.*
+*Gameplay screenshots captured using melonDS and upscaled for readability. Graphic previews were reconstructed from modified game assets.*
 
 
 ## Features
