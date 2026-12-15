@@ -18,7 +18,6 @@ An unofficial English fan translation of **Kouenji Joshi Soccer 2: Koi wa Nebagi
 
 ![English Training Graphics](asset-previews/training-transitions.png)
 
-
 ## Features
 
 - English translation of all 21,278 Japanese-containing entries identified in the original game scripts.
