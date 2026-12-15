@@ -1,0 +1,47 @@
+Project Kouenji 2 — v1.0 RC1 verification report
+
+Source CRC32: ED66FA19
+v0.9.6 CRC32: 28C2FAF4
+Target CRC32: C57ED4B8
+Target SHA-256: ed043da7fa41fa2aee0e85074f396e8147cdebe10f305b6798b8cfa1e16818ba
+ROM length: 67,108,864 bytes
+
+PASS: cumulative and incremental BPS application and byte-identical target
+PASS: ROM header CRC16 and BPS checksums
+PASS: all 387 FAT filesystem entries in bounds and non-overlapping
+PASS: original script record counts and suffix data preserved
+PASS: all previously translated script entries unchanged
+PASS: every new translation matches its stored compact-font encoding
+PASS: each new simulated dialogue line is at most 36 characters
+PASS: preserved identified trailing control bytes (02 07 / 03 07)
+PASS: previous compact font glyphs unchanged
+PASS: all non-script filesystem resources unchanged from v0.9.6
+
+Total script records: 21359
+Japanese-containing original records: 21278
+New Japanese translations: 3661
+New changes including punctuation/labels: 3679
+Unchanged Japanese-containing original records: 0
+New compact glyph pairs: 51
+Unchanged non-Japanese original records: 40
+Potential remaining Japanese glyphs outside compact map in changed script records (heuristic): 0
+
+Changed script files:
+script/DEC.SCR: 2448 Japanese entries
+script/ITEM01.SCR: 27 Japanese entries
+script/ITEM02.SCR: 30 Japanese entries
+script/ITEM03.SCR: 26 Japanese entries
+script/ITEM04.SCR: 39 Japanese entries
+script/ITEM05.SCR: 32 Japanese entries
+script/ITEM06.SCR: 26 Japanese entries
+script/ITEM07.SCR: 28 Japanese entries
+script/ITEM08.SCR: 34 Japanese entries
+script/ITEM09.SCR: 33 Japanese entries
+script/ITEM10.SCR: 120 Japanese entries
+script/ITEM11.SCR: 20 Japanese entries
+script/ITEM12.SCR: 19 Japanese entries
+script/ITEM13.SCR: 21 Japanese entries
+script/JAN.SCR: 1 Japanese entries
+script/NOV.SCR: 757 Japanese entries
+
+LIMITATIONS: no emulator/hardware execution test. No guarantee of complete graphical localization or absence of clipped choices/names. Some English lines condensed. Full linguistic review and runtime testing pending.
