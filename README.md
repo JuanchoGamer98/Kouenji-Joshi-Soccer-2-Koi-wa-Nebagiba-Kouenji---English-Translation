@@ -89,6 +89,20 @@ This is a **binary and script-coverage verification**, not a guarantee of flawle
 
 Please include the patch version, hardware/emulator, chapter/week, location, character, and a screenshot or exact English line. For crashes, provide reproduction steps and whether the issue also occurs in the unmodified Japanese ROM. Do not attach ROM files to issue reports. Please mark story spoilers.
 
+## Contributors
+
+| Contributor | Role |
+|---|---|
+| [JuanchoGamer98](https://github.com/JuanchoGamer98) | Project Founder, Project Lead, Quality Assurance & Hardware Testing |
+| [ChatGPT (OpenAI)](https://chatgpt.com/) | English Translation, ROM Hacking Assistance, Font Engineering, Graphic Editing & Technical Verification |
+
+## Acknowledgements
+
+This project was developed through a collaboration between
+JuanchoGamer98 and ChatGPT, bringing Kouenji Joshi Soccer 2
+to English-speaking players for the first time.
+
+
 ## Rights and distribution
 
 Unofficial fan project, not affiliated with the original developers or publishers. Original game assets and rights belong to their respective owners. This release distributes BPS patches and documentation only, not a game ROM. Review applicable permissions and rights before redistributing. No claim of an open-source license over the original game or its assets is made.
